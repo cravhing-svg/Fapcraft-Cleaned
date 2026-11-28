@@ -1,0 +1,76 @@
+entity.jenny.name=Jenny
+entity.ellie.name=Ellie
+effect.horny_potion=Kanosság bájital
+potion.effect.horny_potion=Kanosság bájitala
+splash_potion.effect.horny_potion=Kanosság robannó bájitala 
+lingering_potion.effect.horny_potion=Kanosság időző bájitala 
+tipped_arrow.effect.horny_potion=Kanosság nyila
+
+genderswap.sexpromt.playerxaskedfory=megkérdezlek arról téged, hogy
+genderswap.sexpromt.autodeletion=A kérelem automatikusan elutasításra kerül egy perc elteltével
+genderswap.sexpromt.accept=Igen
+genderswap.sexpromt.decline=Nem
+genderswap.sexpromt.declineconformation=Az ajánlat elutasításra került
+genderswap.sexpromt.timeout=A szex kérelem ideje lejárt
+
+window.pornwarning.title=Felnőtt tartalom veszély!
+window.pornwarning.text=Ez a verziója a Minecraft-nak módosítva lett úgy, hogy pornográf elemeket tartalmazzon. Azzal, hogy folytatja a játék elindítását ki van téve ennek a veszélynek. Hogyha 18 éven aluli ön és/vagy nem akarja, hogy ez történjen, <br> nyomja meg a Én 18 éven aluli vagyok! gombot.  Ekkor a pornográf tartalom el lesz távolítva a rendszeréből, a játék automatikus bezárja magát, újraindítja és ezután nyugodtan lehet folytatni a háborítatlan Minecraft élményt békében. 
+window.pornwarning.dontaskagain=ne kérdezd meg többször
+window.pornwarning.am18=Legalább 18 éves vagyok!
+window.pornwarning.not18=18 éven aluli vagyok!
+
+action.names.missionary=Misszionárius
+action.names.cowgirl=Lovagló
+action.names.blowjob=Blowjob
+action.names.boobjob=Boobjob
+action.names.doggy=Doggy
+action.names.strip=Sztriptíz
+action.names.dressup=Öltözz fel
+action.names.setnewhome=Állíts be új otthont
+action.names.gohome=Menj haza
+action.names.followme=Kövess engem  
+action.names.stopfollowme=Ne kövess
+action.names.equipment=Felszerelés
+action.names.deepthroat=Mélytorok!
+action.names.talk=Beszéj
+action.names.headpat=Buksi simi
+action.names.anal=Anál
+
+jenny.dialogue.busy=Elfoglalt vagyok most éppen~ 
+jenny.dialogue.followme=Rendben! Máris mögötted vagyok %s~
+jenny.dialogue.bye=Oh.. hát.. szia~
+jenny.dialogue.bye2=Rendben, Haza megyek. szia~
+jenny.dialogue.nobedinsight=nincs ágy a közelben...
+jenny.dialogue.bedobscured=az ágy el van rejtve ...
+jenny.dialogue.hihi=Hihi~
+jenny.dialogue.hehe=Hehe~
+jenny.dialogue.huh=Huh?
+jenny.dialogue.showBobsandveganapls=Mutasd a didkókat és a sunát kérlek :3
+jenny.dialogue.giveblowjob=Ajd nekem szopi szopit és ezek a tiéd lehetnek 
+jenny.dialogue.givesex=A kamatyolást kérném :) 
+jenny.dialogue.givebooba=adj cicit OwO
+jenny.dialogue.blowjobtext1=Mit csinálsz...
+jenny.dialogue.blowjobtext2=eh... fiúk...
+jenny.dialogue.blowjobtext3=OHOhh...!
+jenny.dialogue.blowjobtext4=Ez tényleg szükséges volt?!
+jenny.dialogue.blowjobtext5=Oh~
+jenny.dialogue.blowjobtext6=Tetszik?~
+jenny.dialogue.blowjobtext7=Yee
+jenny.dialogue.blowjobtext8=Hihihi~
+jenny.dialogue.doggytext1=Mire vársz?~
+jenny.dialogue.doggytext2=Ez a segg nem fogja megbaszni magát...
+
+ellie.dialogue.busy=Elfoglalt vagyok most édes~
+ellie.dialogue.followme=Megvédelek drágám~
+ellie.dialogue.stopfollowme=Maradj biztonságba kedvesem~
+ellie.dialogue.gohome=Rendben, anyuci hazamegy... maradj biztonságban édesem ~
+ellie.dialogue.mommyhorny=Anyuci felizgult 
+ellie.dialogue.whattodo=szóval... mit kezdjek veled, báránykám~ ?
+ellie.dialogue.iknow=Mhm.. Már tudom~
+ellie.dialogue.followmedarling=kövess engem, picim~
+ellie.dialogue.cometomommy=Gyere anyucihoz~
+ellie.dialogue.like=Tetszik, amit látsz, édesem?~
+ellie.dialogue.goodboy=jóóóóóó..ehh..fiú...hehe ~
+
+
+
