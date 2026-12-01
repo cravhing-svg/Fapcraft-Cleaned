@@ -3,6 +3,7 @@ package com.trolmastercard.sexmod.networking;
 import com.trolmastercard.sexmod.Main;
 import com.trolmastercard.sexmod.entity.BaseGirlEntity;
 import com.trolmastercard.sexmod.entity.EllieEntity;
+import com.trolmastercard.sexmod.entity.JennyEntity;
 import io.netty.buffer.ByteBuf;
 import java.util.UUID;
 import net.minecraft.entity.player.EntityPlayerMP;
@@ -72,6 +73,8 @@ public class SetPlayerForGirlPacket implements IMessage {
 
                   if (girl instanceof EllieEntity) {
                      ((EllieEntity)girl).snapInPending = true;
+                  } else if (girl instanceof JennyEntity) {
+                     ((JennyEntity)girl).snapInPending = true;
                   }
 
                   girl.setInteractionPlayerUUID(packet.playerUUID);
