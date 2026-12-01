@@ -114,17 +114,17 @@ public class EllieNpcModel extends GirlModel<BaseGirlEntity> {
 
    @Override
    public String[] Top() {
-      return new String[]{"boobsFlesh", "upperBodyL", "upperBodyR"};
+      return new String[]{"upperBodyL", "upperBodyR"};
    }
 
    @Override
    public String[] BottomArmor() {
-      return new String[]{"armorBootyR", "armorBootyL", "armorPantsLowL", "armorPantsLowR", "armorPantsLowR", "armorPantsUpR", "armorPantsUpL", "armorHip"};
+      return new String[]{"armorPantsLowL", "armorPantsLowR", "armorPantsLowR", "armorPantsUpR", "armorPantsUpL", "armorHip"};
    }
 
    @Override
    public String[] Bottom() {
-      return new String[]{"fleshL", "fleshR", "vagina", "hotpants", "slip", "curvesL", "curvesR", "kneeL", "kneeR"};
+      return new String[]{"vagina", "curvesL", "curvesR", "kneeL"};
    }
 
    @Override

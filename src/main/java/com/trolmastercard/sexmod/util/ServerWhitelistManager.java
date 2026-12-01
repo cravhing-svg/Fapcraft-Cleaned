@@ -149,14 +149,6 @@ public class ServerWhitelistManager {
       return 8;
    }
 
-   /** Fired on the first world join: checks GitHub releases once per session and
-    *  shows a chat message if a newer release is available (state file prevents
-    *  re-pestering across sessions for the same version+release). */
-   @SideOnly(Side.CLIENT)
-   public static void checkForUpdatesOnce() {
-      UpdateNotice.checkOnce();
-   }
-
    @SideOnly(Side.CLIENT)
    public static String getGlobalModelOverride() {
       String customModelsKey = getCustomModelsKey();
@@ -532,7 +524,6 @@ public static class ChatHandler {
                if (ServerWhitelistManager.isGlobalRenderingDisabled()) {
                   ServerWhitelistManager.reloadCustomModels();
                }
-               ServerWhitelistManager.checkForUpdatesOnce();
             }
          }
       }

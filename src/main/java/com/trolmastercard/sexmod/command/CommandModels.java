@@ -1,6 +1,6 @@
 package com.trolmastercard.sexmod.command;
 
-import com.trolmastercard.sexmod.reskin.ModelDownloadScreen;
+import com.trolmastercard.sexmod.reskin.NoModelsScreen;
 import net.minecraft.client.Minecraft;
 import net.minecraft.command.CommandBase;
 import net.minecraft.command.ICommandSender;
@@ -10,10 +10,8 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 /**
- * <b>Role.</b> {@code /models} — opens the searchable custom-model archive
- * browser from anywhere, including when packs are already installed. The girl
- * wand only shows the no-models prompt on an empty folder; this command is the
- * direct route to add more packs later.
+ * <b>Role.</b> {@code /models} — opens the offline custom-model folder screen
+ * (open the folder, drop in .zip/.rar packs).
  */
 @SideOnly(Side.CLIENT)
 public class CommandModels extends CommandBase implements IClientCommand {
@@ -40,7 +38,7 @@ public class CommandModels extends CommandBase implements IClientCommand {
       mc.addScheduledTask(new Runnable() {
          @Override
          public void run() {
-            ModelDownloadScreen.show(mc, null);
+            mc.displayGuiScreen(new NoModelsScreen(null));
          }
       });
    }

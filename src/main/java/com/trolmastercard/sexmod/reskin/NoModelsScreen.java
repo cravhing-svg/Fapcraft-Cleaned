@@ -3,22 +3,15 @@ package com.trolmastercard.sexmod.reskin;
 import com.trolmastercard.sexmod.util.ServerWhitelistManager;
 import java.awt.Desktop;
 import java.io.File;
-import java.net.URI;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiScreen;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 /**
- * <b>Role.</b> First-run prompt when no custom-model packs are installed. It
- * used to offer one 560 MB archive download; it now gives the three sane paths:
- * <ul>
- *   <li><b>Browse archive</b> — {@link ModelDownloadScreen}: search, tick packs,
- *       Download all, pause/resume;</li>
- *   <li><b>Open folder</b> — creates {@code sexmod/custom_models/<group>} and
- *       opens it, so a user can drop their own .zip/.rar packs;</li>
- *   <li><b>View on GitHub</b> — the archive page for a manual download.</li>
- * </ul>
+ * <b>Role.</b> Offline prompt when no custom-model packs are installed.
+ * <b>Open folder</b> creates {@code sexmod/custom_models/<group>} and opens it so
+ * the user can drop their own .zip/.rar packs. No network access.
  * The folder path is printed on screen and the prompt returns on every wand
  * open until at least one pack exists.
  */
@@ -49,7 +42,7 @@ public class NoModelsScreen extends GuiScreen {
       int bw = 120;
       int bh = 20;
       int gap = 8;
-      String[] labels = {"Browse archive", "Open folder", "View on GitHub", "Back"};
+      String[] labels = {"Open folder", "Back"};
       int total = labels.length * bw + (labels.length - 1) * gap;
       int bx = (this.width - total) / 2;
       int by = this.height / 2 + 24;
@@ -70,14 +63,8 @@ public class NoModelsScreen extends GuiScreen {
       }
 
       switch (label) {
-         case "Browse archive":
-            this.mc.displayGuiScreen(new ModelDownloadScreen(null));
-            break;
          case "Open folder":
             this.openFolder();
-            break;
-         case "View on GitHub":
-            this.openGithub();
             break;
          case "Back":
          default:
@@ -103,30 +90,18 @@ public class NoModelsScreen extends GuiScreen {
       }
    }
 
-   private void openGithub() {
-      if (Desktop.isDesktopSupported() && Desktop.getDesktop().isSupported(Desktop.Action.BROWSE)) {
-         try {
-            Desktop.getDesktop().browse(new URI(PackDownloader.PAGE_URL));
-         } catch (Exception e) {
-            this.status = "Could not open the browser: " + e.getClass().getSimpleName();
-         }
-      } else {
-         this.status = "Open manually: " + PackDownloader.PAGE_URL;
-      }
-   }
-
    @Override
    public void drawScreen(int mouseX, int mouseY, float partialTicks) {
       this.drawDefaultBackground();
       this.drawCenteredString(this.fontRenderer, "No models found.", this.width / 2, this.height / 2 - 62, 0xFFFFFF);
-      this.drawCenteredString(this.fontRenderer, "Pick packs from the archive, or drop .zip/.rar files into:", this.width / 2, this.height / 2 - 44, 0xAAAAAA);
+      this.drawCenteredString(this.fontRenderer, "Drop .zip/.rar model packs into:", this.width / 2, this.height / 2 - 44, 0xAAAAAA);
       this.drawCenteredString(this.fontRenderer, this.folder, this.width / 2, this.height / 2 - 28, 0x88CCFF);
       this.drawCenteredString(this.fontRenderer, "Then reopen the girl wand (or use /models).", this.width / 2, this.height / 2 - 12, 0x888888);
 
       int bw = 120;
       int bh = 20;
       int gap = 8;
-      String[] labels = {"Browse archive", "Open folder", "View on GitHub", "Back"};
+      String[] labels = {"Open folder", "Back"};
       int total = labels.length * bw + (labels.length - 1) * gap;
       int bx = (this.width - total) / 2;
       int by = this.height / 2 + 24;
